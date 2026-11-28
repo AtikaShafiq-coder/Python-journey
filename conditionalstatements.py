@@ -1,44 +1,44 @@
-# print("---- Conditional Statements----")
-# #  firstly if statement is check if if statemet is false then it moves to
-# # elif statement and if elif statement is also false then it moves to 
-# # else statement 
+print("---- Conditional Statements----")
+#  firstly if statement is check if if statemet is false then it moves to
+# elif statement and if elif statement is also false then it moves to 
+# else statement 
 
-# print("Check which number is greater?")
-# num1 = int(input("Enter the first number: "))
-# num2 = int(input("Enter the second number: "))
-# num3 = int(input("Enter the third number: "))
-# if num1 > num2:
-#     print("number 1 is greater")
-# elif num2 > num3:
-#     print("num2 is greater")
-# else:
-#     print("num3 is greater")
-
-
-# print("Check the number is Even or Odd")
-# num1 = int(input("Enter the first number: "))
-# if num1%2==0:
-#     print("Number is Even")
-# else:
-#     print("number is odd")
+print("Check which number is greater?")
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+num3 = int(input("Enter the third number: "))
+if num1 > num2:
+    print("number 1 is greater")
+elif num2 > num3:
+    print("num2 is greater")
+else:
+    print("num3 is greater")
 
 
-# print("Check for leap year")
-# year = int(input("Enter the Year: "))
-# if year%100==0 and year%400==0:
-#     print("Year is a leapyear")
-# elif year%100!=0 and year%4==0:
-#     print("This is also a leap year")
-# else:
-#     print("not a leap year")
+print("Check the number is Even or Odd")
+num1 = int(input("Enter the first number: "))
+if num1%2==0:
+    print("Number is Even")
+else:
+    print("number is odd")
 
-# print("Eligible for vote or not")
-# name = input("Enter your name: ")
-# age = int(input("Enter your age: "))
-# if age>=18:
-#     print(name, "you are eligible to vote")
-# else:
-#     print(" Sorry ",name, "you don't elegible to vote")
+
+print("Check for leap year")
+year = int(input("Enter the Year: "))
+if year%100==0 and year%400==0:
+    print("Year is a leapyear")
+elif year%100!=0 and year%4==0:
+    print("This is also a leap year")
+else:
+    print("not a leap year")
+
+print("Eligible for vote or not")
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+if age>=18:
+    print(name, "you are eligible to vote")
+else:
+    print(" Sorry ",name, "you don't elegible to vote")
 
 
 
