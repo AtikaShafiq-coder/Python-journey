@@ -1,0 +1,7 @@
+Name: Atika
+Course: BSCS
+Marks: 90
+Grade: A
+Status: Passed
+Department: Computer Science
+Department: Computer Science
